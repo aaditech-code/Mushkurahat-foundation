@@ -1,0 +1,746 @@
+*{
+  margin:0;
+  padding:0;
+  text-decoration: none;
+  list-style:none;
+}
+
+ body{
+  
+  background-color:darkslategray ;
+       background-repeat:no-repeat;
+       background-attachment: fixed;
+       background-size:  cover;
+ }
+ 
+ nav{
+  background-color:dimgray;
+  height:100px;
+  width: 100%;
+  
+ }
+ label.logo{
+  color:white;
+  font-size:35px;
+  line-height:50px;
+  padding:0 100px;
+  font-weight:bold;
+ }
+ nav ul{
+  float:right;
+  padding:0px 50px;
+ }
+ nav ul li{
+  display:inline-block;
+  line-height:80px;
+  margin:0px 9px;
+ }
+ nav ul li a{
+  color:white;
+font-size:17px;
+padding: 7px 13px ;
+ }
+ a:hover{
+  transform:scale(2);
+ }
+.n .u a.active,a:hover{
+  background:green;
+  transition:.10s;
+  border-radius:6px;  
+ }
+.logo .u a .m{
+  background-color: black;
+ }
+ .edit{
+  text-decoration: none;
+  color:white;
+
+ }
+ .edit:hover{
+  background-color:darkcyan;
+ }
+ .checkbtn{
+  color:black;
+ }
+ .container{
+      position:relative;
+  }
+  .container .wrapper{
+      width:90vw;
+      height:75vh;
+      box-shadow: 10px 10px 20px rgba(0,0,0,0.6);
+      margin: .5rem auto;
+      
+  }
+  
+  .container .wrapper-holder{
+      display:grid;
+      grid-template-columns: repeat(8,100%);
+      height:100%;
+      width:100%;
+      animation: slider 10s infinite alternate;
+  }
+    .container  #img-1{
+      background-image: url(lady.jpg );
+      
+      background-position: center;
+      opacity:0.75;
+
+    }
+    .container  #img-2{
+      background-image: url(newwp-11.jpg);
+      background-position: center;
+     background-size: cover;
+     opacity:0.75;
+    }
+    .container  #img-3{
+      background-image: url(newwp-12.jpg);
+      background-position: center;
+      background-size: cover;
+      opacity:0.75;
+    }
+    .container #img-4{
+      background-image: url(cow2.jpg);
+      background-position: center;
+      background-size: cover;
+      opacity:0.75;
+    }
+    .container  #img-5{
+      background-image: url(child2.jpg);
+      background-position: center;
+      opacity:0.75;
+    }
+    .container  #img-6{
+      background-image: url(templep.jpg);
+      background-position: center;
+     background-size: cover;
+     opacity:0.75;
+    } 
+    .container  #img-7{
+      background-image: url( dog2.jpg);
+      background-position: center;
+      background-size: cover;
+      opacity:0.75;
+    }
+    .container #img-8{
+      background-image: url(homeless1.jpg);
+      background-position: center;
+      opacity:0.75;
+    }
+    .container .button-holder .button {
+      background-color:white;
+      width:30px;
+      height:15px;
+      border-radius: 15px;
+      display:inline-block;
+      margin: .3rem; 
+    }
+    .container .button-holder{
+      position:absolute;
+      left:45%;
+      bottom:0%;
+    }
+    .button:hover{
+      transform:scale(1);
+      box-shadow: 0px 0px 7px 4px rgba(0,255,255,0.6);
+    }
+    @keyframes slider{
+      0%{transform:translateX(0%);}
+      5%{transform:translateX(0%);}
+      10%{transform:translateX(-100%);}
+      15%{transform:translateX(-100%);}
+      20%{transform:translateX(-200%);}
+      25%{transform:translateX(-200%);}
+      30%{transform:translateX(-300%);}
+      35%{transform:translateX(-300%);}
+      40%{transform:translateX(-400%);}
+      45%{transform:translateX(-400%);}
+      50%{transform:translateX(-500%);}
+      55%{transform:translateX(-500%);}
+      60%{transform:translateX(-600%);}
+      65%{transform:translateX(-600%);}
+      70%{transform:translateX(-700%);}
+      75%{transform:translateX(-700%);}
+      80%{transform:translateX(-800%);}
+      85%{transform:translateX(-800%);}
+      90%{transform:translateX(-900%);}
+      95%{transform:translateX(-900%);}
+      100%{transform:translateX(-1000%);} 
+    }
+    
+     .bag{
+      padding:30px;
+      box-shadow: rgba(0, 0, 0, 2) 0px 10px 8px;;
+      height:500px;
+      width:1300px;
+       border: 2px solid black;
+       border-radius:10cap;
+     }
+     img{
+      border-radius: 5cap;
+      margin-top:0px;
+      
+      float:right;
+      height:500px;
+      width:30%;
+      display:flex;
+     }
+     .lekh{
+      font-family: cursive;
+      font-size:150%;
+      position:absolute;
+      width:50%;
+      height:50%;
+      margin:100px 0px 0px 5%;
+      
+     }
+     
+    .lekh h1{
+      padding: 20px;
+      font-family: cursive;
+    }
+    .lekh p{
+      font-size: 30px;
+       background-color: crimson;
+    }
+     .lekh .p{
+      
+      background-color: skyblue;
+      color:crimson;
+     }
+   
+     .watch{
+      padding:50px;
+     }
+     .first{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      width:30%;
+      height:90%;
+      position:absolute;
+      background-color:skyblue;
+     }
+     .first:hover{
+      transform:scale(1.1);
+     }
+     #first{
+      width:100%;
+      height:60%;
+      border-radius:55cap;
+     }
+     .handle3{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle3:hover{
+      transform:scale(2);
+     }
+      
+     .handle2{
+      font-family: cursive;
+      text-align:center;
+      padding:50px;
+      font-size:xx-large;
+     }
+     .second{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-left:35%;
+      background-color:crimson;
+     }
+     #second{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .second:hover{
+      transform: scale(1.1);
+     }
+     .handle6{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle6:hover{
+      transform:scale(2)
+     }
+     .handle5{
+      font-family: cursive;
+      text-align:center;
+      padding:10px;
+      font-size:xx-large;
+       
+     }
+     .third{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-left:70%;
+      background-color:skyblue;
+     }
+     #third{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .third:hover{
+      transform: scale(1.1);
+     }
+     .handle9{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle9:hover{
+      transform:scale(2);
+     }
+     .handle8{
+      font-family: cursive;
+      text-align:center;
+      padding:10px;
+      font-size:xx-large;
+     }
+     .fourth{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:45%;
+      background-color:crimson;
+     }
+     #fourth{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .fourth:hover{
+      transform: scale(1.1);
+     }
+     .handle12{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle12:hover{
+      transform:scale(2);
+     }
+     .handle11{
+      font-family: cursive;
+      text-align:center;
+      padding:30px;
+      font-size:xx-large;
+     }
+     .fifth{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:45%;
+      margin-left:35%;
+      background-color:skyblue;
+     }
+     #fifth{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .fifth:hover{
+      transform: scale(1.1);
+     }
+     .handle15{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle15:hover{
+      transform:scale(2);
+     }
+     .handle14{
+      font-family: cursive;
+      text-align:center;
+      padding:30px;
+      font-size:xx-large;
+     }
+     .sixth{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:45%;
+      margin-left:70%;
+      background-color:crimson;
+     }
+     #sixth{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .sixth:hover{
+      transform: scale(1.1);
+     }
+     .handle18{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle18:hover{
+      transform:scale(2);
+     }
+     .handle17{
+     
+      text-align:center;
+      padding:30px;
+      font-size:xx-large;
+     }
+     .seventh{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:90%;
+      background-color:skyblue;
+     }
+     #seventh{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .seventh:hover{
+      transform: scale(1.1);
+     }
+     .handle21{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle21:hover{
+      transform:scale(2);
+     }
+     .handle20{
+      font-family: cursive;
+      text-align:center;
+      padding:30px;
+      font-size:xx-large;
+     }
+     .eighth{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:90%;
+      margin-left:35%;
+      background-color:crimson;
+     }
+     #eighth{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .eighth:hover{
+      transform: scale(1.1);
+     }
+     .handle24{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle24:hover{
+      transform:scale(2);
+     }
+     .handle23{
+      font-family: cursive;
+      text-align:center;
+      padding:10px;
+      font-size:xx-large;
+     }
+     .ninth{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:90%;
+      margin-left:70%;
+      background-color:skyblue;
+     }
+     #ninth{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .ninth:hover{
+      transform: scale(1.1);
+     }
+     .handle27{
+      
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle27:hover{
+      transform:scale(2);
+     }
+     .handle26{
+      font-family: cursive;
+      text-align:center;
+      padding:30px;
+      font-size:xx-large;
+     }
+     .tenth{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:135%;
+      background-color:crimson;
+     }
+     #tenth{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .tenth:hover{
+      transform: scale(1.1);
+     }
+     .handle30{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle30:hover{
+      transform:scale(2);
+     }
+     .handle29{
+      font-family: cursive;
+      text-align:center;
+      padding:30px;
+      font-size:xx-large;
+     }
+     .eleventh{
+      box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+      border:2px solid black;
+      position:absolute;
+      width:30%;
+      height:90%;
+      margin-top:135%;
+      margin-left:35%;
+      background-color:skyblue;
+     }
+     #eleventh{
+      width:100%;
+      height: 60%;
+      border-radius:55cap;
+     }
+     .eleventh:hover{
+      transform: scale(1.1);
+     }
+     .handle33{
+      position: absolute;
+      background-color:lightgreen;
+    border-radius:2cap;
+    margin-left:30%;
+    font-size:150%;
+     }
+     .handle33:hover{
+      transform:scale(2);
+     }
+     .handle32{
+      font-family: cursive;
+      text-align:center;
+      padding:50px;
+      font-size:xx-large;
+     }
+     
+        .std0{
+          box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+          margin:195% 0% 0% 8%;
+        background-color:cadetblue;
+          width:40%;
+          height:10%;
+          position:absolute;
+          border-radius:10rem;
+          text-align: center;
+        } 
+        .std1{
+          box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+          font-size:20px;
+          background-color: brown;
+           }
+           details{
+            font-size:20px;
+           }
+           .std2{
+            box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+            border-radius:10rem;
+            text-align: center;
+            margin:190% 0% 0% 50%;
+            background-color: cadetblue;
+            width:40%;
+           }
+           .std2:hover{
+            transform:scale(1.1);
+           }
+           .std3{
+            box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+            border-radius:10rem;
+            text-align: center;
+            margin:1% 0% 0% 50%;
+            background-color:cadetblue;
+            width:40%;
+           }
+           .std3:hover{
+            transform:scale(1.1);
+           }
+           .std4{
+            box-shadow: rgba(0, 0, 0, 2) 20px 30px 8px;;
+            border-radius:10rem;
+            text-align: center;
+            margin:1% 0% 0% 50%;
+            background-color:cadetblue;
+            width:40%;
+           }
+           .std4:hover{
+            transform:scale(1.1);
+           }
+            .std5{
+               font-size:100%;
+               text-decoration:none;
+                color:black; 
+             }
+           .page{
+           
+            color:white;
+            position: absolute;
+            background-color:lightslategray ;
+            margin-top:15%;
+            width:100%;
+            height:85%;
+           }
+         .page3{
+          list-style:circle;
+          width:30%;
+          height:50%;
+          padding:20px;
+          margin-left:30%;
+          position:absolute;
+            font-size:150%;
+           }
+           .page5{
+            
+            padding:10px;
+            list-style-type:disc;
+            text-decoration: none;
+           }
+
+           .page6{
+            text-decoration: none;
+            color:white;
+           }
+           .page4{
+            margin-left:70%;
+            width:30%;
+            height:50%;
+            padding:20px;
+            position:absolute;
+              font-size:150%;
+           }
+           .page2{
+            background-color:black;
+          position: absolute;
+          padding: 50px;
+           }
+
+            
+            .final{
+              position:absolute;
+              background-color: darkcyan;
+              width:100%;
+              margin-top:30%;
+            }
+            .final2{
+              margin-left:60%;
+              position: absolute;
+            }
+            .final3{
+              position:absolute;
+              background-color: darkcyan;
+              width:100%;
+            }
+            .fa-square-whatsapp{
+              margin-top:4%;
+              margin-left: 60%;
+              font-size: 40px;
+            }
+            .fa-facebook{
+               margin-left:82;
+              font-size: 40px;
+            }
+            .fa-x-twitter{
+              margin-left:82;
+              font-size: 40px;
+            }
+            .fa-square-instagram{
+              margin-left:82;
+              font-size: 40px;
+            }
+            .fa-square-whatsapp:hover{
+            box-shadow: rgba(0, 0, 0, 2) 0px 3px 8px;;
+            background-color: aqua;
+            font-size: 50px;
+            }
+          .fa-facebook:hover{
+            box-shadow: rgba(0, 0, 0, 2) 0px 3px 8px;;
+            background-color: aqua;
+            font-size: 50px;
+          }
+          .fa-x-twitter:hover{
+            box-shadow: rgba(0, 0, 0, 2) 0px 3px 8px;;
+            background-color: aqua;
+            font-size: 50px;
+          }
+          .fa-square-instagram:hover{
+            box-shadow: rgba(0, 0, 0, 2) 0px 3px 8px;;
+            background-color: aqua;
+            font-size: 50px;
+          }
+          .fa-bars{
+            font-size: 20px;
+          }
+          .watch h1{
+            background-color: crimson;
+            color:turquoise;
+          }
+           
+     

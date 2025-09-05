@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Donation Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(login_bg2.jpg);
+            background-size: cover;
+            background-position: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            width: 90%;
+            max-width: 1000px;
+            height: 90vh;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+
+        .wrapper, .qr {
+            flex: 1;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: transparent;
+        }
+
+        .wrapper {
+            border-right: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .wrapper h1, .qr h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: black;
+        }
+
+        .input-box {
+            margin-bottom: 15px;
+        }
+
+        .input-box input {
+            background-color: lightseagreen;
+            width: 100%;
+            height: 40px;
+            padding: 10px;
+            border-radius: 40px;
+            font-size: 16px;
+            border: none;
+            color: white;
+        }
+
+        .input-box input::placeholder {
+            color: white;
+        }
+
+        .input-box2 {
+            font-size: 18px;
+            border-radius: 25px;
+            width: 100%;
+            height: 40px;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .input-box2:hover {
+            background-color: #0056b3;
+        }
+
+        .upload-box {
+            margin-bottom: 15px;
+        }
+
+        .upload-box label {
+            font-size: 16px;
+            color: black;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .upload-box input[type="file"] {
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+        }
+
+        .qr img {
+            max-width: 350px;
+            width: 100%;
+            height: 90%;
+            margin: 0 auto;
+            border-radius: 10px;
+            object-fit:cover;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .wrapper {
+                border-right: none;
+                border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Form on the left -->
+        <div class="wrapper">
+            <form method="post" action="donordetails.php" enctype="multipart/form-data">
+                <h1><u>Donation Form</u></h1>
+
+                <div class="input-box">
+                    <input type="text" placeholder="Your full name" name="fullname" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Your age" name="age" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Your mobile no." name="mobile" required>
+                </div>
+                <div class="input-box">
+                    <input type="text" placeholder="Your address" name="address" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" id="amount" placeholder="Amount" name="amount" required>
+                </div>
+
+                <div class="upload-box">
+                    <label for="payment_screenshot">Upload Payment Screenshot</label>
+                    <input type="file" id="payment_screenshot" name="payment_screenshot" accept="image/*,application/pdf" required>
+                </div>
+
+                <input type="submit" class="input-box2" name="dd" value="Donate">
+            </form>
+        </div>
+
+        <!-- QR Code on the right -->
+        <div class="qr">
+            <h3>Please scan QR code to pay through any UPI app</h3>
+            <img src="projectimages/qrcode.jpg" alt="QR Code">
+        </div>
+    </div>
+</body>
+</html>
